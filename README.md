@@ -32,3 +32,4 @@ Beschwerderecht
 Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Für den Anbieter zuständig ist das Bayerische Landesamt für Datenschutzaufsicht, Promenade 18, 91522 Ansbach (www.lda.bayern.de).
 Änderungen
 Wir passen diese Erklärung an, wenn sich die App oder die Rechtslage ändert. Die jeweils aktuelle Fassung findest du in der App unter Profil → Datenschutz. Stand: Dezember 2026.
+ 
